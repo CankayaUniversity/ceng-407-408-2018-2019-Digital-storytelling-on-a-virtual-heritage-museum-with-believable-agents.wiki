@@ -105,11 +105,12 @@ Agile software methods are the same as their essence, but they are divided into 
 
 	Ideal Scrum team must include Product Owner, Scrum Master, and Development team. Each member has its own tasks. Scrum describes this as a self-organizing and cross-functional team. For large enterprise projects, ideal team size should be 7 people. For smaller projects, team size should be 4 people (Jasper van der Hoek, 2017). 
 
- 
-_Figure 1: Sprints of the Project_
+ ![Figure 1: Sprints of the Project](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure1-sprints-of-project.png)
+Figure 1: Sprints of the Project
 
 Sprints are small, iterative, cross-functional and important development cycles of the scrum methodology. Sprints show us which jobs will be finished during the time period created. The entire project process is divided into sprints to provide a short version release. The structure of the sprints are intended to minimize errors in the continuation of the project. Unlike traditional methods, the sprint structure is flexible. Because our project is comprehensive and requires a multi-disciplinary study, sprint provides a significant benefit. We planned the sprint design as four sprints as seen in the figure. We took care to keep the tasks distributed to the sprints at an optimal level throughout the project. As the needs of the project may vary in the ongoing processes, the usage of the traditional method will increase the cost due to changing requirements, so this method is not suitable for the project.  However, due to the reasons mentioned above we preferred to use agile methodologies in the project as the agile method minimizes the cost of changing requirements.
- 
+
+ ![Figure 2: Scrum Board with Tasks](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure2-scrum-board-with-tasks.png)
 				_Figure 2: Scrum Board with Tasks_
 
 A scrum board (Fig. 2) was also used to organize and plan tasks in existing sprints. The tasks are written to the cards. Scrum boards are divided into three stages, which can be increased or decreased according to different projects. The stages in the project are “To Do”, “In Progress” and “Done" respectively. The "To Do" phase includes the definition of tasks according to their priority and the cards of defined tasks. "In Progress" phase represents the tasks currently being worked on. In the "Done" phase, successfully completed tasks are specified. These specified tasks are mentioned below.
@@ -163,6 +164,7 @@ Operating System: Windows 10.
 •	Exit from game
 
 Diagram:
+![Figure 3: Main Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure3-main-menu-use-case-diagram.png)
 Figure 3: Main Menu Use Case Diagram
 
 ###  Brief Description
@@ -192,7 +194,8 @@ iii)	Adjust music volume
 •	Confirm changed settings
 •	Cancel changed settings
 Diagram: 
-•	Figure 4: Settings Window Use Case Diagram
+![Figure 4: Settings Window Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure4-settings-window-use-case-diagram.png)
+Figure 4: Settings Window Use Case Diagram
 
 
 ###  Brief Description
@@ -221,7 +224,8 @@ iii)	Close inventory
 
 •	Open progress diary
 •	Rotate camera
- 
+
+ ![Figure 5: In-game Features Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure5-ingame-features-use-case-diagram.png)
 Figure 5: In-game Features Use Case Diagram
 
 
