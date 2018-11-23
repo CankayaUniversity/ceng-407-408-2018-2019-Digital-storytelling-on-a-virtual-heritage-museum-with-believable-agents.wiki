@@ -103,10 +103,10 @@ The virtual museum project, which features the elements of Turkish horror cultur
 
 Agile software methods are the same as their essence, but they are divided into various sub-branches that differ in their processes. A popular one of these arms is the Scrum method (M. John). Scrum is an administrative model with very simple rules at first glance [2]. It is implemented for the management of complex software projects whose requirements are not explicitly specific, open to change. Scrum does not specify the steps to be followed in detail in the project and instead offers a flexible management with a few simple but important rules. Scrum requires teamwork so everyone must act together. It makes the release within time and with the minimal cost. Scrum development methodology divides project development time into parcels and sub-works. In the project development process, sub-works are completed within a certain period of time. These periods are called “sprint”. At the end of each sprint, the software product must appear to be available and applicable. 
 
-	Ideal Scrum team must include Product Owner, Scrum Master, and Development team. Each member has its own tasks. Scrum describes this as a self-organizing and cross-functional team. For large enterprise projects, ideal team size should be 7 people. For smaller projects, team size should be 4 people (Jasper van der Hoek, 2017). 
+Ideal Scrum team must include Product Owner, Scrum Master, and Development team. Each member has its own tasks. Scrum describes this as a self-organizing and cross-functional team. For large enterprise projects, ideal team size should be 7 people. For smaller projects, team size should be 4 people (Jasper van der Hoek, 2017). 
 
  ![Figure 1: Sprints of the Project](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure1-sprints-of-project.png)
-Figure 1: Sprints of the Project
+_Figure 1: Sprints of the Project_
 
 Sprints are small, iterative, cross-functional and important development cycles of the scrum methodology. Sprints show us which jobs will be finished during the time period created. The entire project process is divided into sprints to provide a short version release. The structure of the sprints are intended to minimize errors in the continuation of the project. Unlike traditional methods, the sprint structure is flexible. Because our project is comprehensive and requires a multi-disciplinary study, sprint provides a significant benefit. We planned the sprint design as four sprints as seen in the figure. We took care to keep the tasks distributed to the sprints at an optimal level throughout the project. As the needs of the project may vary in the ongoing processes, the usage of the traditional method will increase the cost due to changing requirements, so this method is not suitable for the project.  However, due to the reasons mentioned above we preferred to use agile methodologies in the project as the agile method minimizes the cost of changing requirements.
 
@@ -165,7 +165,7 @@ Operating System: Windows 10.
 
 Diagram:
 ![Figure 3: Main Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure3-main-menu-use-case-diagram.png)
-Figure 3: Main Menu Use Case Diagram
+_Figure 3: Main Menu Use Case Diagram_
 
 ###  Brief Description
 
@@ -195,7 +195,7 @@ iii)	Adjust music volume
 •	Cancel changed settings
 Diagram: 
 ![Figure 4: Settings Window Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure4-settings-window-use-case-diagram.png)
-Figure 4: Settings Window Use Case Diagram
+_Figure 4: Settings Window Use Case Diagram_
 
 
 ###  Brief Description
@@ -226,7 +226,7 @@ iii)	Close inventory
 •	Rotate camera
 
  ![Figure 5: In-game Features Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-Digital-storytelling-on-a-virtual-heritage-museum-with-believable-agents/blob/master/figure5-ingame-features-use-case-diagram.png)
-Figure 5: In-game Features Use Case Diagram
+_Figure 5: In-game Features Use Case Diagram_
 
 
 ###  Brief Description
