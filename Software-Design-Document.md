@@ -228,6 +228,7 @@ In the project, plan is to design different environments for the main story and 
 
 
 5.	REFERENCES
+
 [1] Weibel, R. P., Grübel, J., Zhao, H., Thrash, T., Meloni, D., Hölscher, C., Schinazi, V. R. Virtual Reality Experiments with Physiological Measures. J. Vis. Exp. (138), e58318, doi:10.3791/58318 (2018).
 
 [2] Cihan Yılmaz, Scrum Nedir?, 2018.
